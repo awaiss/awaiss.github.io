@@ -29,6 +29,8 @@
     <nav class="toc" aria-label="On this site">
       <ul>
         <li><a href="index.html#research">Research</a></li>
+        <li><a href="index.html#grants">Grants</a></li>
+        <li><a href="index.html#experience">Experience</a></li>
         <li><a href="index.html#publications">Publications</a></li>
         <li><a href="index.html#news">News</a></li>
         <li><a href="index.html#teaching">Teaching</a></li>
@@ -41,7 +43,7 @@
     <section aria-label="About">
       <p class="lede">I build sensors that measure what is hard to see from the outside: the water status of a living leaf, the quality of meat on a carcass, or how gas and liquid separate inside a pipe.</p>
       <p>My tools are air-coupled ultrasound, hyperspectral imaging and electrical tomography, together with the signal processing and machine learning needed to turn raw measurements into numbers that someone can act on. I care most about the measurement itself, about understanding the physics well enough that the data mean what we think they mean.</p>
-      <p>I am a postdoctoral researcher in Automatic Control at Luleå University of Technology, funded by the Kempe Foundations. Before coming to Luleå I was an assistant professor at Riphah International University in Lahore, and I did my PhD at Lodz University of Technology as a Marie Skłodowska-Curie fellow in the European TOMOCON network.</p>
+      <p>I am a postdoctoral researcher in Automatic Control at Luleå University of Technology, on a stipend from the Kempe Foundations, and principal investigator of two projects funded in 2026. Before coming to Luleå I was an assistant professor at Riphah International University in Lahore, and I did my PhD at Lodz University of Technology as a Marie Skłodowska-Curie fellow in the European TOMOCON network.</p>
     </section>
 
     <section id="research">
@@ -56,9 +58,14 @@
 </svg>
         <div>
           <h3>Listening to plants under drought</h3>
-          <p>An air-coupled ultrasonic beam passes through a leaf without touching it. As the leaf dries, its cells lose turgor and the transmitted signal changes in amplitude, travel time and spectrum. In potato, a crop whose thin leaves show no usable thickness resonance, these changes located the turgor loss point within 2.5% relative water content of the destructive pressure–volume reference. I am now moving from detached leaves to whole plants grown in the lab, working with acoustics and plant physiology groups at CSIC and CITA in Spain and at SLU in Sweden.</p>
-          <p class="papers">Key papers: <a href="https://doi.org/10.1038/s41598-026-72465-3">Scientific Reports 2026</a> · <a href="https://doi.org/10.3389/fpls.2025.1620868">Frontiers in Plant Science 2025</a></p>
+          <p>An air-coupled ultrasonic beam passes through a leaf without touching it. As the leaf dries, its cells lose turgor and the transmitted signal changes in amplitude, travel time and spectrum. Potato leaves are too thin to show the thickness resonances that earlier ultrasonic methods relied on, so we used a non-resonant approach. Across 17 leaves, every ultrasonic indicator placed the turgor loss point within 2.5% of the destructive pressure–volume reference. I am now moving from detached leaves to whole plants grown in the lab, working with acoustics and plant physiology groups at CSIC and CITA in Spain and at SLU in Sweden.</p>
         </div>
+        <figure class="fig fig-2">
+          <a href="assets/img/potato-plants.webp"><img src="assets/img/potato-plants.webp" width="1167" height="482" alt="Two potted potato plants seen from above, with the leaves used for measurement circled and numbered." loading="lazy"></a>
+          <a href="assets/img/potato-amplitude-rwc.webp"><img src="assets/img/potato-amplitude-rwc.webp" width="1206" height="882" alt="Scatter plot of ultrasonic peak-to-peak amplitude against relative water content, with a sigmoid fit and a dashed line marking the turgor loss point." loading="lazy"></a>
+          <figcaption>Left: potato plants with the measured leaves marked. Right: the transmitted ultrasonic amplitude falls steeply as the leaf dries, and the knee of the curve coincides with the physiological turgor loss point. From <a href="https://doi.org/10.1038/s41598-026-72465-3">Sattar et al., Scientific Reports 2026</a>, CC BY 4.0.</figcaption>
+        </figure>
+        <p class="papers">Key papers: <a href="https://doi.org/10.1038/s41598-026-72465-3">Scientific Reports 2026</a> · <a href="https://doi.org/10.3389/fpls.2025.1620868">Frontiers in Plant Science 2025</a></p>
       </article>
 
       <article class="theme">
@@ -70,7 +77,7 @@
 </svg>
         <div>
           <h3>Reindeer meat quality from hyperspectral images</h3>
-          <p>Reindeer meat is an important regional product in northern Sweden, yet its quality is still judged largely by eye and by hand. I image carcasses at the slaughterhouse with a hyperspectral camera and pair each image with pH measurements, to find out how much of what matters for quality can be read from the spectrum without cutting into the meat.</p>
+          <p>Reindeer meat is an important regional product in northern Sweden, yet its quality is still judged largely by eye and by hand. I image carcasses at the slaughterhouse with a hyperspectral camera and pair each image with pH measurements, to find out how much of what matters for quality can be read from the spectrum without cutting into the meat. Our review found no earlier hyperspectral study on reindeer carcasses, so this dataset is the first of its kind.</p>
           <p class="papers">Key paper: <a href="https://doi.org/10.3389/fanim.2026.1846088">Frontiers in Animal Science 2026</a></p>
         </div>
       </article>
@@ -82,12 +89,49 @@
 </svg>
         <div>
           <h3>Tomography for process control</h3>
-          <p>My PhD work used electrical resistance and capacitance tomography to look inside inline gas–liquid swirl separators. It produced fast reconstruction methods and, together with partners in the TOMOCON network, one of the first separators controlled in real time from tomographic images. I continue this line as a consultant for PREDIT in Kuopio, Finland, where I work on sensor modelling and measurement software for industrial tomography.</p>
-          <p class="papers">Key papers: <a href="https://doi.org/10.3390/s22124443">Sensors 2022</a> · <a href="https://doi.org/10.3390/s20216069">Sensors 2020</a> · <a href="https://doi.org/10.1109/ACCESS.2020.2986724">IEEE Access 2020</a></p>
+          <p>My PhD work used electrical resistance and capacitance tomography to look inside inline gas–liquid swirl separators. It produced fast reconstruction methods and, together with partners in the TOMOCON network, a separator controlled in real time from tomographic images. With the tomography-based controller, the separator captured 93% of the gas instead of 76%.</p>
         </div>
+        <figure class="fig fig-tomo">
+          <a href="assets/img/ert-sensor.webp"><img src="assets/img/ert-sensor.webp" width="756" height="992" alt="Electrical resistance tomography sensor mounted on a transparent pipe, with electrodes and signal conditioning units inside a mesh shield." loading="lazy"></a>
+          <a href="assets/img/ert-gas-core.webp"><img src="assets/img/ert-gas-core.webp" width="1568" height="284" alt="Reconstructed image of the gas core inside the separator, shown as an orange band along a time axis." loading="lazy"></a>
+          <figcaption>The ERT sensor on the inline swirl separator at TU Delft, and the gas core it reconstructs over time. From <a href="https://doi.org/10.3390/s22124443">Garcia, Sattar et al., Sensors 2022</a>, CC BY 4.0.</figcaption>
+        </figure>
+        <p class="papers">Key papers: <a href="https://doi.org/10.3390/s22124443">Sensors 2022</a> · <a href="https://doi.org/10.3390/s20216069">Sensors 2020</a> · <a href="https://doi.org/10.1109/ACCESS.2020.2986724">IEEE Access 2020</a></p>
       </article>
 
       <p class="aside-note">I also collaborate on applied machine learning, including intrusion detection, industrial uses of large language models and augmented reality for teaching and surgery. Much of this work grew out of projects with my former MSc students.</p>
+    </section>
+
+    <section id="grants">
+      <h2>Grants</h2>
+      <div class="grants">
+        <article class="grant">
+          <p class="grant-meta"><span>Principal investigator</span><span>SEK 355,000</span></p>
+          <h3>LISTEN</h3>
+          <p class="grant-sub">Early detection of water stress in potato</p>
+          <p>A pilot project that takes the ultrasonic leaf measurements from detached leaves to living potato plants grown in a controlled environment, aiming to detect water stress before it shows.</p>
+          <p class="grant-funder">Stiftelsen Stina Werners fond · awarded 2026</p>
+        </article>
+        <article class="grant">
+          <p class="grant-meta"><span>Principal investigator</span><span>SEK 500,000</span></p>
+          <h3>RenQual</h3>
+          <p class="grant-sub">Reindeer meat quality documentation</p>
+          <p>Brings research-based quality measurement into reindeer meat companies in Norrbotten. Together with Njálgies in Arvidsjaur, it produces and field-tests a practical guideline for measuring carcass pH and colour alongside EUROP grading.</p>
+          <p class="grant-funder">NorrlandsNavet IMPACT · Dec 2026 – Jul 2027</p>
+        </article>
+      </div>
+      <p class="more">Earlier recognition: MSCA Seal of Excellence (2025) · Best Paper, International Interdisciplinary PhD Workshop (2019)</p>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <ul class="cv">
+        <li><time>2025 –</time><div><strong>Postdoctoral researcher</strong>, Luleå University of Technology, Sweden<span>Ultrasonic and hyperspectral sensing for agriculture and food, on a Kempe Foundations stipend.</span></div></li>
+        <li><time>2026 –</time><div><strong>Consultant, process tomography</strong>, PREDIT, Kuopio, Finland<span>Sensor modelling and measurement software for industrial tomography.</span></div></li>
+        <li><time>2024 – 2025</time><div><strong>Senior consultant, artificial intelligence</strong>, Odyssey Solutions<span>Computer vision systems in production for theft detection and supply-chain counting, and the company’s AI roadmap.</span></div></li>
+        <li><time>2022 – 2025</time><div><strong>Assistant professor and programme lead</strong>, Riphah International University, Lahore, Pakistan<span>Led the Data Science programme, taught computer vision and data science, and supervised seven MSc theses.</span></div></li>
+        <li><time>2018 – 2022</time><div><strong>Marie Skłodowska-Curie early-stage researcher</strong>, Lodz University of Technology, Poland<span>PhD in the H2020 TOMOCON network on tomographic sensors for process control, with research stays in Delft, Dresden, Curitiba and Kuopio.</span></div></li>
+      </ul>
     </section>
 
     <section id="publications">
@@ -106,20 +150,19 @@
     <section id="news">
       <h2>News</h2>
       <ul class="news">
-        <li><time datetime="2026-12">Dec 2026</time><span>Stiftelsen Stina Werners fond is funding LISTEN, a pilot project on early detection of water stress in potato.</span></li>
+        <li><time datetime="2026-12">Dec 2026</time><span>LISTEN, my pilot project on early water-stress detection in potato, is funded by Stiftelsen Stina Werners fond.</span></li>
+        <li><time datetime="2026-12">Dec 2026</time><span>RenQual starts, funded by NorrlandsNavet, bringing carcass quality measurement into reindeer meat companies.</span></li>
         <li><time datetime="2026-12">Dec 2026</time><span>Second hyperspectral imaging campaign in Arvidsjaur, adding 150 reindeer carcasses to the dataset.</span></li>
         <li><time datetime="2026-09">Sep 2026</time><span>Our paper on non-resonant ultrasound and turgor loss in potato leaves is out in <a href="https://doi.org/10.1038/s41598-026-72465-3">Scientific Reports</a>.</span></li>
-        <li><time datetime="2026">2026</time><span>Review of reindeer meat classification and quality assessment published in <a href="https://doi.org/10.3389/fanim.2026.1846088">Frontiers in Animal Science</a>.</span></li>
+        <li><time datetime="2026-05">May 2026</time><span>Review of reindeer meat classification and quality assessment published in <a href="https://doi.org/10.3389/fanim.2026.1846088">Frontiers in Animal Science</a>.</span></li>
         <li><time datetime="2025">2025</time><span>Review of ultrasound monitoring in agriculture published in <a href="https://doi.org/10.3389/fpls.2025.1620868">Frontiers in Plant Science</a>.</span></li>
-        <li><time datetime="2025">2025</time><span>MSCA Seal of Excellence for the SYMBIOSIS fellowship proposal.</span></li>
         <li><time datetime="2025-02">Feb 2025</time><span>Started as a postdoctoral researcher at Luleå University of Technology.</span></li>
       </ul>
     </section>
 
     <section id="teaching">
       <h2>Teaching and supervision</h2>
-      <p>At Riphah International University I led the Data Science programme and taught courses from first-year programming to doctoral research methods, including computer vision, data structures and research methodology. I supervised seven MSc theses to completion, and three of them were published with the student as first author.</p>
-      <p>At Luleå I mentor doctoral and master’s students in research methods and am completing the university’s qualifying course in higher education pedagogy. I review for IEEE Access, Flow Measurement and Instrumentation and MDPI Sensors, among other journals.</p>
+      <p>I have taught courses from first-year programming to doctoral research methods, including computer vision and data structures. Of the seven MSc theses I supervised to completion, three were published with the student as first author. At Luleå I mentor doctoral and master’s students in research methods and am completing the university’s qualifying course in higher education pedagogy. I review for IEEE Access, Flow Measurement and Instrumentation and MDPI Sensors, among other journals.</p>
     </section>
 
     <footer class="foot">
